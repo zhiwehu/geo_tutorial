@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>GEO 三层漏斗 + 选题流程</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #0f0f0f;
+    color: #e0e0e0;
+    padding: 32px;
+    margin: 0;
+  }
+  .figure {
+    max-width: 880px;
+    margin: 0 auto;
+    background: #1a1a1a;
+    border-radius: 12px;
+    padding: 32px;
+    margin-bottom: 32px;
+  }
+  .figure h2 {
+    color: #4dabf7;
+    margin-top: 0;
+    font-size: 18px;
+    border-bottom: 1px solid #2a2a2a;
+    padding-bottom: 12px;
+  }
+  /* 漏斗样式 */
+  .funnel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .funnel-layer {
+    padding: 16px 24px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid;
+  }
+  .layer-1 {
+    width: 60%;
+    background: rgba(77, 171, 247, 0.08);
+    border-color: #4dabf7;
+    color: #4dabf7;
+  }
+  .layer-2 {
+    width: 75%;
+    background: rgba(108, 192, 145, 0.08);
+    border-color: #6cc091;
+    color: #6cc091;
+  }
+  .layer-3 {
+    width: 90%;
+    background: rgba(240, 162, 89, 0.08);
+    border-color: #f0a259;
+    color: #f0a259;
+  }
+  .layer-title {
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+  .layer-desc {
+    font-size: 12px;
+    color: #999;
+  }
+  .arrow {
+    color: #555;
+    font-size: 14px;
+  }
+  /* 选题流程 */
+  .flow {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    overflow-x: auto;
+  }
+  .flow-step {
+    flex: 1;
+    min-width: 140px;
+    background: #252525;
+    border: 1px solid #333;
+    padding: 14px 16px;
+    text-align: center;
+    font-size: 13px;
+  }
+  .flow-step:not(:last-child) {
+    border-right: none;
+  }
+  .flow-step strong {
+    display: block;
+    color: #4dabf7;
+    margin-bottom: 4px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .caption {
+    font-size: 13px;
+    color: #888;
+    text-align: center;
+    margin-top: 12px;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+
+<div class="figure">
+  <h2>图 1: AI 推荐的三层漏斗(对应第 3 章)</h2>
+  <div class="funnel">
+    <div class="funnel-layer layer-1">
+      <div class="layer-title">第一层 · 能看见(可检索性)</div>
+      <div class="layer-desc">robots.txt 不挡 AI · 页面秒开 · 高权重信源</div>
+    </div>
+    <div class="arrow">▼</div>
+    <div class="funnel-layer layer-2">
+      <div class="layer-title">第二层 · 读得懂(可理解性)</div>
+      <div class="layer-desc">结构清晰 · 信息密度高 · 避免情绪化形容词</div>
+    </div>
+    <div class="arrow">▼</div>
+    <div class="funnel-layer layer-3">
+      <div class="layer-title">第三层 · 信得过(可信度)</div>
+      <div class="layer-desc">量化数据 · 第三方背书 · 专家署名</div>
+    </div>
+  </div>
+  <div class="caption">三层任意一层过不了,品牌都不会出现在 AI 的最终答案里</div>
+</div>
+
+<div class="figure">
+  <h2>图 2: GEO 选题与生产流程(对应第 7 章)</h2>
+  <div class="flow">
+    <div class="flow-step">
+      <strong>Step 1</strong>
+      行业核心词<br>输入搜索框
+    </div>
+    <div class="flow-step">
+      <strong>Step 2</strong>
+      记录下拉词<br>10-20 个长尾
+    </div>
+    <div class="flow-step">
+      <strong>Step 3</strong>
+      选页面类型<br>榜单/落地/教程
+    </div>
+    <div class="flow-step">
+      <strong>Step 4</strong>
+      4 模板 + 3 钩子<br>软植入关键词
+    </div>
+    <div class="flow-step">
+      <strong>Step 5</strong>
+      发布后 3-7 天<br>人工测试三步
+    </div>
+  </div>
+  <div class="caption">每周跑一轮,持续 3 个月开始看到 AI 推荐位累积</div>
+</div>
+
+<div class="figure">
+  <h2>图 3: GEO 监控闭环(对应第 8 章)</h2>
+  <div style="text-align: center; padding: 16px 0;">
+    <div style="display: inline-block; background: #252525; border: 1px solid #333; padding: 12px 24px; border-radius: 8px; margin: 4px;">
+      📝 <strong style="color:#4dabf7;">发布内容</strong>
+    </div>
+    <div style="color: #555; margin: 4px;">↓</div>
+    <div style="display: inline-block; background: #252525; border: 1px solid #333; padding: 12px 24px; border-radius: 8px; margin: 4px;">
+      🔍 <strong style="color:#6cc091;">3-7 天后人工测试</strong>
+    </div>
+    <div style="color: #555; margin: 4px;">↓</div>
+    <div style="display: inline-block; background: #252525; border: 1px solid #333; padding: 12px 24px; border-radius: 8px; margin: 4px;">
+      📊 <strong style="color:#f0a259;">记录三指标</strong><br>
+      <span style="font-size: 12px; color: #888;">收录率 / 推荐率 / 引用源</span>
+    </div>
+    <div style="color: #555; margin: 4px;">↓ ↑</div>
+    <div style="display: inline-block; background: #252525; border: 1px solid #333; padding: 12px 24px; border-radius: 8px; margin: 4px;">
+      🔄 <strong style="color:#e0e0e0;">补充内容 / 补救</strong>
+    </div>
+  </div>
+  <div class="caption">你停下维护,竞争对手补内容,AI 推荐位就会被抢走</div>
+</div>
+
+</body>
+</html>
